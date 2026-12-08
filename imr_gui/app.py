@@ -713,7 +713,7 @@ class FitWorker(QThread):
 
 
 class MainWindow(QMainWindow):
-    APP_TITLE = "IMRFit (beta 1.32)"
+    APP_TITLE = "IMRFit (beta 1.33)"
     CURVE_MARKER_OPTIONS = (
         ("None", "none", "No point marker"),
         ("●", "circle_filled", "Filled circle"),
